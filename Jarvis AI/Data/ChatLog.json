@@ -1,0 +1,342 @@
+[
+    {
+        "role": "user",
+        "content": "Hello jarvis hello janu."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis hello janu."
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to meet you!"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to meet you!"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Paraj Panchani"
+    },
+    {
+        "role": "assistant",
+        "content": "Paraj Panchani"
+    },
+    {
+        "role": "user",
+        "content": "Photo editor."
+    },
+    {
+        "role": "user",
+        "content": "Photo editor."
+    },
+    {
+        "role": "assistant",
+        "content": "Adobe Photoshop is a popular photo editing software."
+    },
+    {
+        "role": "assistant",
+        "content": "Adobe Photoshop is a popular photo editing software."
+    },
+    {
+        "role": "user",
+        "content": "When is 12th board assessment india?"
+    },
+    {
+        "role": "user",
+        "content": "The search results for 'When is 12th board assessment india? are :\n[start]\nTitle: CBSE Exam Class 12 2025: Supplementary Date Sheet ... - Shiksha\nDescription:  The CBSE 12th board exams 2026 will likely be held between February 15 and April 4, 2026 in pen and paper format. CBSE released the CBSE 12th Syllabus 2026. It\u00a0... \n\nTitle: CBSE Date Sheet 2025 for class 10 and 12 - Times of India\nDescription:  3 Dec 2024  \u00b7  The CBSE class 10th exams will be held from February 15th to March 18th, 2025, while the class 12th exams will take place from February 15th to April 4th, 2025. \n\nTitle: CBSE 2025: Major changes introduced by the board this year\nDescription:  6 Jan 2025  \u00b7  The board exams are set to commence on February 15, 2025. Class 10 exams will conclude by March 18, while Class 12 exams will extend until April 1. \n\nTitle: CBSE Exam 2025: Practical/Internal Assessment dates out for ...\nDescription:  24 Oct 2024  \u00b7  CBSE Practical/Internal Assessment dates for classes 10th, and 12th have been announced. Students preparing for the CBSE Board Exam 2025 can\u00a0... \n\nTitle: CBSE 12th Exam Pattern 2025: Check Latest Paper ... - Shiksha\nDescription:  30 May 2025  \u00b7  CBSE Class 12 exams 2025 were conducted in pen and paper format between February 15 and April 4, 2025. CBSE released exam guidelines for\u00a0... \n\n[end]"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the 12th board assessment in India is scheduled to take place from February 15th to April 1st, 2025."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the 12th board assessment in India is scheduled to take place from February 15th to April 1st, 2025."
+    },
+    {
+        "role": "user",
+        "content": "When is 12th board reasment india?"
+    },
+    {
+        "role": "user",
+        "content": "The search results for 'When is 12th board re-exam india? are :\n[start]\nTitle: GSEB HSC Supplementary Time Table 2025 (PDF OUT) - Shiksha\nDescription:  GSEB HSC supplementary exam 2025 will be held from June 23 to June 30, 2025. Students can download the GSEB HSC Supplementary time table 2025 PDF on this page. \n\nTitle: CBSE Exam Class 12 2025: Supplementary Date Sheet (Soon ...\nDescription:  The CBSE 12th board exams 2026 will likely be held between February 15 and April 4, 2026 in pen and paper format. CBSE released the CBSE 12th Syllabus 2026. It\u00a0... \n\nTitle: GSEB HSC Supplementary Exam Date 2025 (Out) - CollegeDekho\nDescription:  GSEB HSC Supplementary Exam Date 2025 has been released and the supplementary exams will be held from June 23 to July 3, 2025. Check complete details on\u00a0... \n\nTitle: CBSE Class 10th, 12th Improvement Exam Dates - Schools\nDescription:  The Central Board of Secondary Education (CBSE) will conduct the CBSE Class 10, 12 improvement exams from July 15, 2025. The detailed CBSE improvement date\u00a0... \n\nTitle: TN 12th supplementary exam timetable 2025: Key dates announced ...\nDescription:  8 May 2025  \u00b7  The TN 12th supplementary exam timetable for 2025 will be released on May 9, 2025. The exams for students who did not pass the main exams will\u00a0... \n\n[end]"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the 12th board re-exam in India is scheduled to take place from June 23 to July 3, 2025, for GSEB HSC students, and from July 15, 2025, for CBSE Class 12 improvement exams."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the 12th board re-exam in India is scheduled to take place from June 23 to July 3, 2025, for GSEB HSC students, and from July 15, 2025, for CBSE Class 12 improvement exams."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat with you again!"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat with you again!"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Paraj Panchani"
+    },
+    {
+        "role": "assistant",
+        "content": "Paraj Panchani"
+    },
+    {
+        "role": "user",
+        "content": "Who created you?"
+    },
+    {
+        "role": "user",
+        "content": "Who created you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I was created by a team of developers."
+    },
+    {
+        "role": "assistant",
+        "content": "I was created by a team of developers."
+    },
+    {
+        "role": "user",
+        "content": "What is the share price of tcs?"
+    },
+    {
+        "role": "user",
+        "content": "The search results for 'What is the share price of tcs? are :\n[start]\nTitle: Tata Consultancy Services Ltd. - Share/Stock Price - Moneycontrol\nDescription:  Tata Consultancy Services Ltd. ; Day Range. 3,358.70. 3,390.90 ; 52 Week Range. 3,056.05. 4,592.25 ; All Time Range. 103.84. 4,592.25. \n\nTitle: \nDescription: /\n\nTitle: Tata Consultancy Services - TCS Share Price Today - Groww\nDescription:  TCS Share Price - Get Tata Consultancy Services LIVE BSE/NSE stock price with Performance, Fundamentals, Market Cap, Share holding, financial report,\u00a0... \n\nTitle: Tata Consultancy Services Ltd share price | About TCS - Screener\nDescription:  Market Cap \u20b9 12,37,525 Cr. Current Price \u20b9 3,422; High / Low \u20b9 4,592 / 3,056; Stock P/E 25.5; Book Value \u20b9 262; Dividend Yield\u00a0... \n\nTitle: TCS stock - NSE\nDescription: \n\n[end]"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current share price of TCS is \u20b9 3,422."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current share price of TCS is \u20b9 3,422."
+    },
+    {
+        "role": "user",
+        "content": "Teach me about gravity."
+    },
+    {
+        "role": "user",
+        "content": "Teach me about gravity."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat with you again!"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat with you again!"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "user",
+        "content": "How are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "user",
+        "content": "Open youtube."
+    },
+    {
+        "role": "user",
+        "content": "Search about gravity on google."
+    },
+    {
+        "role": "user",
+        "content": "The search results for 'Gravity. are :\n[start]\nTitle: Gravity - Wikipedia\nDescription:  In physics, gravity also known as gravitation or a gravitational interaction, is a fundamental interaction, a mutual attraction between all massive\u00a0... \n\nTitle: What Is Gravity? | NASA Space Place \u2013 NASA Science for Kids\nDescription:  Gravity is the force by which a planet or other body draws objects toward its center. The force of gravity keeps all of the planets in orbit around the sun. \n\nTitle: \nDescription:  In physics, gravity, also known as gravitation or a gravitational interaction, is a fundamental interaction, a mutual attraction between all massive particles. On Earth, gravity takes a slightly different meaning: the observed force between...   Wikipedia \n\nTitle:   Gravity of Earth (Unit profile)  \nDescription:  Gravity of Earth (Unit profile) \n\nTitle: Gravity | Definition, Physics, & Facts | Britannica\nDescription:  30 May 2025  \u00b7  Gravity, in mechanics, is the universal force of attraction acting between all bodies of matter. It is by far the weakest force known in\u00a0... \n\n[end]"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, gravity is a fundamental interaction in physics, which is a mutual attraction between all massive particles. It is the force that draws objects towards each other, and is responsible for keeping planets in orbit around the sun. On Earth, gravity is the observed force between objects, and is the weakest force known in mechanics."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, gravity is a fundamental interaction in physics, which is a mutual attraction between all massive particles. It is the force that draws objects towards each other, and is responsible for keeping planets in orbit around the sun. On Earth, gravity is the observed force between objects, and is the weakest force known in mechanics."
+    },
+    {
+        "role": "user",
+        "content": "Play any song on youtube."
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat!"
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to chat!"
+    },
+    {
+        "role": "user",
+        "content": "How are you jarvis?"
+    },
+    {
+        "role": "user",
+        "content": "How are you jarvis?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm functioning well, thank you for asking!"
+    },
+    {
+        "role": "user",
+        "content": "What is the time?"
+    },
+    {
+        "role": "user",
+        "content": "What is the time?"
+    },
+    {
+        "role": "assistant",
+        "content": "It's 20 hours, 3 minutes, and 13 seconds."
+    },
+    {
+        "role": "assistant",
+        "content": "It's 20 hours, 3 minutes, and 13 seconds."
+    },
+    {
+        "role": "user",
+        "content": "Give means 12 hours format."
+    },
+    {
+        "role": "user",
+        "content": "Give means 12 hours format."
+    },
+    {
+        "role": "assistant",
+        "content": "It's 8:03 PM."
+    },
+    {
+        "role": "assistant",
+        "content": "It's 8:03 PM."
+    },
+    {
+        "role": "user",
+        "content": "What is today's date?"
+    },
+    {
+        "role": "user",
+        "content": "What is today's date?"
+    },
+    {
+        "role": "assistant",
+        "content": "Today's date is June 10, 2025."
+    },
+    {
+        "role": "assistant",
+        "content": "Today's date is June 10, 2025."
+    },
+    {
+        "role": "user",
+        "content": "My birth date is 20 january 2006."
+    },
+    {
+        "role": "user",
+        "content": "My birth date is 20 january 2006."
+    },
+    {
+        "role": "assistant",
+        "content": "You are 19 years old."
+    },
+    {
+        "role": "assistant",
+        "content": "You are 19 years old."
+    },
+    {
+        "role": "user",
+        "content": "What is my birth date?"
+    }
+]
